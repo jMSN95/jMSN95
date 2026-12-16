@@ -18,12 +18,12 @@ Real-time on-chain engines in strict TypeScript: **Yellowstone gRPC**, **pump.fu
 
 ### 🛠️ What I build
 
-| | Service | Delivery |
-| --- | --- | --- |
-| 🔔 | **Alerts bot**: wallet or new-pool tracking, Telegram alerts | 3–5 days |
-| 🔬 | **Strategy audit**: realistic replay on real on-chain data, written report | 1 week |
-| 🧪 | **Paper bot**: full bot with simulator and dashboard | 1–2 weeks |
-| ⚡ | **Live bot**: gRPC + Jito execution, risk limits, deployment | 3–4 weeks |
+| | Service | Price | Delivery |
+| --- | --- | --- | --- |
+| 🔔 | **Alerts bot**: wallet or new-pool tracking, Telegram alerts | **$85** | 2–3 days |
+| 🔬 | **Strategy audit**: realistic replay on real on-chain data, written report | **$170** | 3–4 days |
+| 🧪 | **Paper bot**: full bot with simulator and dashboard | **$345** | 4–7 days |
+| ⚡ | **Live bot**: gRPC + Jito execution, risk limits, deployment | **$850** | 10–14 days |
 
 ### 📌 Featured project
 
@@ -38,7 +38,7 @@ Real-time on-chain engines in strict TypeScript: **Yellowstone gRPC**, **pump.fu
 - **Honest numbers**: no profit promises. I tell you what the data says before you risk money.
 - **You keep your keys**: dedicated wallet, readable code, paper mode first.
 - **Proof at every delivery**: tests, screen recording, setup guide.
-- **Payment in crypto only**: SOL or USDC on Solana, 50% upfront and 50% on delivery.
+- **Payment in crypto only**: SOL or USDC on the Solana network, fixed prices, 50% upfront and 50% on delivery.
 - I don't build volume bots, fake-holder bundlers or sandwich/MEV attacks.
 
 <div align="center">
